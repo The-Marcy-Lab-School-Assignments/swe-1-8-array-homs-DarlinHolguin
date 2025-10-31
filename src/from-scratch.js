@@ -12,9 +12,8 @@ const getIndexOfApple = (foods) => {
 const getSquaredTotal = (sum, numbers) => {
   numbers.reduce(number => number * number)
 
-
 };
-console.log(getSquaredTotal([1, 2, 3]));
+
 
 // every
 const hasOnlyEvenNumbers = () => {

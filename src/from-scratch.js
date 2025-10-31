@@ -1,14 +1,25 @@
 // find
-const getUserById = () => { };
+const getUserById = (users, id) => {
+  return users.find(user => user.id === id)
+};
 
 // findIndex
-const getIndexOfApple = () => { };
+const getIndexOfApple = (foods) => {
+  return foods.findIndex(food => food.name === "apple")
+};
 
 // reduce
-const getSquaredTotal = () => { };
+const getSquaredTotal = (sum, numbers) => {
+  numbers.reduce(number => number * number)
+
+
+};
+console.log(getSquaredTotal([1, 2, 3]));
 
 // every
-const hasOnlyEvenNumbers = () => { };
+const hasOnlyEvenNumbers = () => {
+
+};
 
 // some
 const anyGreaterThan10 = () => { };
